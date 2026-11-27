@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>«Күншуақ» — Частный эко-детский сад в Алматы (от 1,5 до 6 лет)</title>
+  <meta name="description" content="Частный трёхъязычный детский сад «Күншуақ» в Алматы. Методика Монтессори, 5-разовое Халал-питание, онлайн-камеры 24/7, малые группы до 14 детей, госзаказ." />
+  <meta property="og:title" content="«Күншуақ» — Частный эко-детский сад в Алматы" />
+  <meta property="og:description" content="Трёхъязычная среда (Қазақша · Русский · English), Монтессори, 5-разовое Халал-питание и онлайн-камеры 24/7." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Nunito:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ======================================================================
+       Header / Navigation
+       ====================================================================== -->
+  <header class="header" id="siteHeader">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Күншуақ — на главную">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4.5" />
+            <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Күншуақ</span>
+          <span class="brand__meta" data-i18n="brandMeta">Балабақша · Алматы</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#programs" class="nav__link" data-i18n="navPrograms">Программы</a>
+        <a href="#routine" class="nav__link" data-i18n="navMenu">Режим и меню</a>
+        <a href="#pricing" class="nav__link" data-i18n="navPricing">Стоимость</a>
+        <a href="#about" class="nav__link" data-i18n="navAbout">О садике</a>
+        <a href="#contacts" class="nav__link" data-i18n="navContacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="ru">РУС</button>
+          <button type="button" class="lang-switch__btn" data-lang-btn="kz">ҚАЗ</button>
+        </div>
+
+        <a href="tel:+77074201890" class="header__phone">+7 (707) 420-18-90</a>
+
+        <button type="button" class="btn btn--primary btn--sm header__cta" data-open-booking="general" data-i18n="ctaExcursion">
+          Записаться на экскурсию
+        </button>
+
+        <button type="button" class="burger" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-label="Мобильное меню">
+    <div class="mobile-menu__links">
+      <a href="#programs" class="mobile-menu__link" data-i18n="navPrograms">Программы</a>
+      <a href="#routine" class="mobile-menu__link" data-i18n="navMenu">Режим и меню</a>
+      <a href="#pricing" class="mobile-menu__link" data-i18n="navPricing">Стоимость</a>
+      <a href="#about" class="mobile-menu__link" data-i18n="navAbout">О садике</a>
+      <a href="#contacts" class="mobile-menu__link" data-i18n="navContacts">Контакты</a>
+    </div>
+    <div class="mobile-menu__footer">
+      <a href="tel:+77074201890" class="btn btn--secondary btn--full">+7 (707) 420-18-90</a>
+      <button type="button" class="btn btn--primary btn--full" data-open-booking="general" data-i18n="ctaExcursion">
+        Записаться на экскурсию
+      </button>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- ====================================================================
+         Hero Section
+         ==================================================================== -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div>
+          <p class="hero__eyebrow" data-i18n="heroEyebrow">Частный эко-сад в Алматы · от 1,5 до 6 лет</p>
+          <h1 class="hero__title" data-i18n="heroTitle">Тёплое пространство, куда ребёнок бежит с улыбкой</h1>
+          <p class="hero__subtitle" data-i18n="heroSubtitle">
+            Трёхъязычная среда (қазақша, русский, English), бережная методика Монтессори, 5-разовое халал-питание и онлайн-камеры 24/7. Работаем по госзаказу.
+          </p>
+
+          <div class="hero__actions">
+            <button type="button" class="btn btn--primary" data-open-booking="general" data-i18n="ctaExcursion">
+              Записаться на экскурсию
+            </button>
+            <a href="#pricing" class="btn btn--secondary" data-i18n="ctaCalculate">
+              Рассчитать стоимость
+            </a>
+          </div>
+
+          <div class="hero__facts">
+            <div>
+              <div class="hero-fact__value" data-i18n="heroFact1Val">До 14 детей</div>
+              <div class="hero-fact__label" data-i18n="heroFact1Lbl">в группе и 2 педагога рядом</div>
+            </div>
+            <div>
+              <div class="hero-fact__value" data-i18n="heroFact2Val">Онлайн 24/7</div>
+              <div class="hero-fact__label" data-i18n="heroFact2Lbl">видеонаблюдение со смартфона</div>
+            </div>
+            <div>
+              <div class="hero-fact__value" data-i18n="heroFact3Val">Госзаказ</div>
+              <div class="hero-fact__label" data-i18n="heroFact3Lbl">принимаем ваучеры и Kaspi Red</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="hero__image-wrap">
+            <img
+              src="assets/hero.jpg"
+              alt="Воспитатель и дети играют с деревянными кубиками и рисуют в светлой группе детского сада Күншуақ"
+              class="hero__image"
+            />
+          </div>
+          <div class="hero__rating-card">
+            <div class="rating-badge">4.9</div>
+            <div>
+              <div class="rating-card__title" data-i18n="ratingTitle">4.9 ★ в 2ГИС</div>
+              <div class="rating-card__sub" data-i18n="ratingSub">142 отзыва родителей Алматы</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Key Pillars / Trust Advantages
+         ==================================================================== -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="pillarsEyebrow">Почему «Күншуақ»</span>
+          <h2 class="section-title" data-i18n="pillarsTitle">Спокойствие родителей и бережное развитие каждый день</h2>
+          <p class="section-subtitle" data-i18n="pillarsSub">
+            Мы объединили международные стандарты раннего развития, тёплое семейное отношение и полную прозрачность для мам и пап.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M3.6 9h16.8M3.6 15h16.8M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+              </svg>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="p1Title">Трёхъязычная среда</h3>
+            <p class="pillar-card__desc" data-i18n="p1Desc">Қазақша, русский и English встроены в живое общение, сказки, песни и игры — без стресса и зубрёжки.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon pillar-card__icon--sage" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 10l5-3v10l-5-3z" />
+                <rect x="3" y="6" width="12" height="12" rx="2" />
+              </svg>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="p2Title">Видеонаблюдение 24/7</h3>
+            <p class="pillar-card__desc" data-i18n="p2Desc">Защищённый доступ к камерам в игровых комнатах и на площадке прямо с телефона родителей в любое время.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3c-2.5 2-4 5-4 8a4 4 0 0 0 8 0c0-3-1.5-6-4-8z" />
+                <path d="M6 19h12" />
+              </svg>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="p3Title">5-разовое Халал-питание</h3>
+            <p class="pillar-card__desc" data-i18n="p3Desc">Собственная кухня, свежие фермерские продукты без сахара и полуфабрикатов. Индивидуальное меню при аллергии.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon pillar-card__icon--sage" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" />
+                <path d="M9.5 12l1.8 1.8L15 10" />
+              </svg>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="p4Title">Здоровье и безопасность</h3>
+            <p class="pillar-card__desc" data-i18n="p4Desc">Ежедневный утренний фильтр медсестры, закрытая охраняемая территория, очистители воздуха и нормы СанПиН.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z" />
+              </svg>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="p5Title">Мягкая адаптация</h3>
+            <p class="pillar-card__desc" data-i18n="p5Desc">Малые группы до 14 детей, рядом воспитатель и ассистент. Первую неделю мама может находиться рядом с малышом.</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-card__icon pillar-card__icon--sage" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2" />
+                <path d="M3 10h18M7 15h4" />
+              </svg>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="p6Title">Госзаказ и Kaspi Pay</h3>
+            <p class="pillar-card__desc" data-i18n="p6Desc">Официальная лицензия и участие в госзаказе (ваучеры). Удобная ежемесячная оплата через Kaspi QR и Kaspi Red.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Interactive Age Groups Section
+         ==================================================================== -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="groupsEyebrow">Возрастные группы</span>
+          <h2 class="section-title" data-i18n="groupsTitle">Программа, которая растёт вместе с ребёнком</h2>
+          <p class="section-subtitle" data-i18n="groupsSub">
+            В каждой группе своя предметно-развивающая среда из натурального дерева, подобранная строго под возраст и темперамент детей.
+          </p>
+        </div>
+
+        <div class="group-tabs" id="groupTabs" role="tablist" aria-label="Возрастные группы"></div>
+
+        <div class="group-panel" role="tabpanel">
+          <div class="group-panel__media">
+            <img id="groupImg" src="assets/hero.jpg" alt="Возрастная группа детского сада Күншуақ" />
+          </div>
+          <div>
+            <span class="group-panel__age" id="groupAgeBadge"></span>
+            <h3 class="group-panel__title" id="groupTitle"></h3>
+            <p class="group-panel__desc" id="groupDesc"></p>
+
+            <div class="group-meta">
+              <div>
+                <div class="group-meta__label" data-i18n="metaSizeLbl">Размер группы</div>
+                <div class="group-meta__val" id="groupSizeVal"></div>
+              </div>
+              <div>
+                <div class="group-meta__label" data-i18n="metaStaffLbl">Педагоги</div>
+                <div class="group-meta__val" id="groupStaffVal"></div>
+              </div>
+              <div>
+                <div class="group-meta__label" data-i18n="metaLangLbl">Языки</div>
+                <div class="group-meta__val" id="groupLangVal"></div>
+              </div>
+            </div>
+
+            <div class="group-studios" id="groupStudios"></div>
+
+            <button type="button" class="btn btn--primary" data-open-booking="group" data-i18n="groupCta">
+              Записаться в эту группу на экскурсию
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Space Gallery / Virtual Tour
+         ==================================================================== -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="galleryEyebrow">Пространство сада</span>
+          <h2 class="section-title" data-i18n="galleryTitle">Светлые залы и собственный двор с видом на горы</h2>
+          <p class="section-subtitle" data-i18n="gallerySub">
+            Нажмите на любое фото, чтобы рассмотреть детали интерьера, прогулочной зоны и нашего питания.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="gallery-card" tabindex="0">
+            <div class="gallery-card__img-wrap">
+              <img src="assets/montessori.jpg" alt="Монтессори-класс из натуральной берёзы" class="gallery-card__img" />
+            </div>
+            <div class="gallery-card__body">
+              <div>
+                <h3 class="gallery-card__title" data-i18n="g1Title">Монтессори-класс</h3>
+                <p class="gallery-card__caption" data-i18n="g1Cap">Натуральная берёза, сенсорные материалы и уютный уголок для чтения</p>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">+</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" tabindex="0">
+            <div class="gallery-card__img-wrap">
+              <img src="assets/playground.jpg" alt="Закрытый зелёный двор с видом на горы Алатау" class="gallery-card__img" />
+            </div>
+            <div class="gallery-card__body">
+              <div>
+                <h3 class="gallery-card__title" data-i18n="g2Title">Охраняемый двор</h3>
+                <p class="gallery-card__caption" data-i18n="g2Cap">Эко-площадка с теневым навесом, мягким покрытием и видом на Алатау</p>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">+</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" tabindex="0">
+            <div class="gallery-card__img-wrap">
+              <img src="assets/creative.jpg" alt="Творческая и музыкальная студия с детской домброй" class="gallery-card__img" />
+            </div>
+            <div class="gallery-card__body">
+              <div>
+                <h3 class="gallery-card__title" data-i18n="g3Title">Творчество и музыка</h3>
+                <p class="gallery-card__caption" data-i18n="g3Cap">Уроки игры на домбре, живопись, лепка из глины и ритмика</p>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">+</span>
+            </div>
+          </article>
+
+          <article class="gallery-card" tabindex="0">
+            <div class="gallery-card__img-wrap">
+              <img src="assets/meal.jpg" alt="Полезный детский завтрак в Халал-столовой" class="gallery-card__img" />
+            </div>
+            <div class="gallery-card__body">
+              <div>
+                <h3 class="gallery-card__title" data-i18n="g4Title">Своя Халал-кухня</h3>
+                <p class="gallery-card__caption" data-i18n="g4Cap">Тёплые каши, свежие ягоды, домашняя выпечка и натуральные компоты</p>
+              </div>
+              <span class="gallery-card__zoom" aria-hidden="true">+</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Daily Routine & Interactive 5-Day Halal Menu
+         ==================================================================== -->
+    <section class="section" id="routine">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="routineEyebrow">Режим дня и питание</span>
+          <h2 class="section-title" data-i18n="routineTitle">Понятный ритм дня и вкусное 5-разовое меню</h2>
+          <p class="section-subtitle" data-i18n="routineSub">
+            Предсказуемый распорядок помогает детям чувствовать себя уверенно, а сбалансированное меню даёт энергию для открытий.
+          </p>
+        </div>
+
+        <div class="routine-grid">
+          <div class="schedule-card">
+            <h3 class="card-heading" data-i18n="scheduleTitle">Распорядок дня</h3>
+            <p class="card-subheading" data-i18n="scheduleSub">Пн – Пт · с 08:00 до 19:00</p>
+            <ol class="timeline" id="scheduleList"></ol>
+          </div>
+
+          <div class="menu-card">
+            <h3 class="card-heading" data-i18n="menuTitle">Меню недели (Халал)</h3>
+            <p class="card-subheading" data-i18n="menuSub">Одобрено детским нутрициологом · без белого сахара</p>
+            <div class="day-tabs" id="dayTabs" role="tablist" aria-label="Дни недели"></div>
+            <div class="menu-list" id="menuList"></div>
+            <div class="menu-note">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;">
+                <circle cx="12" cy="12" r="9" />
+                <path d="M12 8v4M12 16h.01" />
+              </svg>
+              <span data-i18n="menuNote">У ребёнка непереносимость глютена, лактозы или аллергия? Наш шеф-повар готовит индивидуальную замену блюд без доплаты.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Tuition Plans & Interactive Tenge Calculator
+         ==================================================================== -->
+    <section class="section section--sage" id="pricing">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow" data-i18n="pricingEyebrow">Стоимость и калькулятор</span>
+          <h2 class="section-title" data-i18n="pricingTitle">Прозрачные тарифы без скрытых взносов</h2>
+          <p class="section-subtitle" data-i18n="pricingSub">
+            В стоимость уже включены 5-разовое питание, все основные занятия, английский, домбра, логопед-диагностика и доступ к камерам.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="plans-stack">
+            <article class="plan-card plan-card--featured">
+              <div class="plan-card__top">
+                <h3 class="plan-card__name" data-i18n="plan1Name">Полный день</h3>
+                <span class="plan-card__time" data-i18n="plan1Time">08:00 – 19:00</span>
+              </div>
+              <div class="plan-card__price">
+                <strong data-i18n="plan1Price">185 000 ₸</strong> <span data-i18n="plan1Unit">/ мес</span>
+              </div>
+              <p class="plan-card__goszakaz" data-i18n="plan1Gos">С госзаказом (ваучером): от 120 000 ₸/мес</p>
+              <ul class="plan-card__list">
+                <li><span class="check-dot">✓</span><span data-i18n="plan1F1">5-разовое Халал-питание на своей кухне</span></li>
+                <li><span class="check-dot">✓</span><span data-i18n="plan1F2">Трёхъязычная программа + Монтессори</span></li>
+                <li><span class="check-dot">✓</span><span data-i18n="plan1F3">Студии: домбра, арт, хореография, шахматы</span></li>
+                <li><span class="check-dot">✓</span><span data-i18n="plan1F4">Онлайн-камеры 24/7 и фотоотчёт в WhatsApp</span></li>
+              </ul>
+            </article>
+
+            <article class="plan-card">
+              <div class="plan-card__top">
+                <h3 class="plan-card__name" data-i18n="plan2Name">Неполный день</h3>
+                <span class="plan-card__time" data-i18n="plan2Time">08:00 – 13:00</span>
+              </div>
+              <div class="plan-card__price">
+                <strong data-i18n="plan2Price">125 000 ₸</strong> <span data-i18n="plan2Unit">/ мес</span>
+              </div>
+              <p class="plan-card__goszakaz" data-i18n="plan2Gos">С госзаказом (ваучером): от 90 000 ₸/мес</p>
+              <ul class="plan-card__list">
+                <li><span class="check-dot">✓</span><span data-i18n="plan2F1">Завтрак, второй завтрак и полноценный обед</span></li>
+                <li><span class="check-dot">✓</span><span data-i18n="plan2F2">Весь утренний блок Монтессори и языков</span></li>
+                <li><span class="check-dot">✓</span><span data-i18n="plan2F3">Прогулка во дворе и мягкая социализация</span></li>
+                <li><span class="check-dot">✓</span><span data-i18n="plan2F4">Идеально для первой адаптации малышей 1,5–3 лет</span></li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="calc-card" id="tuitionCalculator">
+            <div>
+              <h3 class="card-heading" data-i18n="calcTitle">Калькулятор оплаты</h3>
+              <p class="card-subheading" data-i18n="calcSub">Соберите удобный формат и сразу увидите точную сумму в тенге.</p>
+
+              <div class="calc-group">
+                <span class="calc-label" data-i18n="calcFormatLbl">Формат посещения</span>
+                <div class="segmented" role="group">
+                  <button type="button" class="segmented__btn is-active" data-calc-plan="full" data-i18n="calcFullBtn">Полный день</button>
+                  <button type="button" class="segmented__btn" data-calc-plan="half" data-i18n="calcHalfBtn">До обеда</button>
+                </div>
+              </div>
+
+              <div class="calc-group">
+                <span class="calc-label" data-i18n="calcDiscountsLbl">Льготы и скидки</span>
+                <div class="calc-toggles">
+                  <label class="toggle-option">
+                    <span class="toggle-option__left">
+                      <input type="checkbox" data-calc-toggle="goszakaz" />
+                      <span>
+                        <div class="toggle-option__title" data-i18n="optGosTitle">Есть госзаказ (ваучер Балапан / Дара бала)</div>
+                        <div class="toggle-option__sub" data-i18n="optGosSub">Субсидия государства вычитается автоматически</div>
+                      </span>
+                    </span>
+                    <span class="toggle-option__price" id="optGosPrice">−65 000 ₸</span>
+                  </label>
+
+                  <label class="toggle-option">
+                    <span class="toggle-option__left">
+                      <input type="checkbox" data-calc-toggle="secondChild" />
+                      <span>
+                        <div class="toggle-option__title" data-i18n="optSecTitle">Второй ребёнок из одной семьи</div>
+                        <div class="toggle-option__sub" data-i18n="optSecSub">Семейная скидка на базовый тариф</div>
+                      </span>
+                    </span>
+                    <span class="toggle-option__price">−10%</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="calc-group">
+                <span class="calc-label" data-i18n="calcAddonsLbl">Дополнительные опции (по желанию)</span>
+                <div class="calc-toggles">
+                  <label class="toggle-option">
+                    <span class="toggle-option__left">
+                      <input type="checkbox" data-calc-toggle="logoped" />
+                      <span>
+                        <div class="toggle-option__title" data-i18n="optLogTitle">Индивидуальный логопед</div>
+                        <div class="toggle-option__sub" data-i18n="optLogSub">3 индивидуальных занятия в неделю</div>
+                      </span>
+                    </span>
+                    <span class="toggle-option__price toggle-option__price--add">+25 000 ₸</span>
+                  </label>
+
+                  <label class="toggle-option">
+                    <span class="toggle-option__left">
+                      <input type="checkbox" data-calc-toggle="robotics" />
+                      <span>
+                        <div class="toggle-option__title" data-i18n="optRobTitle">Робототехника и шахматы PRO</div>
+                        <div class="toggle-option__sub" data-i18n="optRobSub">Для детей от 4 лет · 2 раза в неделю</div>
+                      </span>
+                    </span>
+                    <span class="toggle-option__price toggle-option__price--add">+18 000 ₸</span>
+                  </label>
+
+                  <label class="toggle-option">
+                    <span class="toggle-option__left">
+                      <input type="checkbox" data-calc-toggle="transfer" />
+                      <span>
+                        <div class="toggle-option__title" data-i18n="optTrTitle">Развозка по Бостандыкскому району</div>
+                        <div class="toggle-option__sub" data-i18n="optTrSub">Автокресла и сопровождающий педагог</div>
+                      </span>
+                    </span>
+                    <span class="toggle-option__price toggle-option__price--add">+30 000 ₸</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-summary">
+              <div class="calc-total-row">
+                <span class="calc-total-label" data-i18n="calcTotalLbl">Итого в месяц:</span>
+                <span class="calc-total-value" id="calcTotalValue">185 000 ₸</span>
+              </div>
+              <div class="calc-breakdown" id="calcBreakdown"></div>
+              <button type="button" class="btn btn--primary btn--full" data-open-booking="calc" data-i18n="calcCta">
+                Закрепить расчёт и записаться
+              </button>
+              <p class="kaspi-note" data-i18n="kaspiNote">
+                Доступна оплата через Kaspi QR, Kaspi Red и безналичный расчёт по договору
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Director & Team Section
+         ==================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="director-card">
+          <div class="director-card__photo">
+            <img src="assets/director.jpg" alt="Айгүл Серікқызы — основатель и методист детского сада Күншуақ" />
+          </div>
+          <div>
+            <span class="eyebrow" data-i18n="dirEyebrow">О нашей команде</span>
+            <blockquote class="director-quote" data-i18n="dirQuote">
+              «Мы создавали “Күншуақ” как место, в которое сами с лёгким сердцем отвели бы своих детей. Здесь не подгоняют под шаблон — здесь слышат каждого ребёнка и уважают его темп.»
+            </blockquote>
+            <div class="director-author" data-i18n="dirName">Айгүл Серікқызы</div>
+            <div class="director-role" data-i18n="dirRole">Основатель и старший методист · Стаж 14 лет · Сертифицированный педагог Монтессори (AMI)</div>
+
+            <div class="team-highlights">
+              <div>
+                <div class="team-stat__num" data-i18n="stat1Num">100%</div>
+                <div class="team-stat__text" data-i18n="stat1Txt">педагогов с профильным образованием и санкнижками</div>
+              </div>
+              <div>
+                <div class="team-stat__num" data-i18n="stat2Num">3 языка</div>
+                <div class="team-stat__text" data-i18n="stat2Txt">носитель английского и билингвальные воспитатели</div>
+              </div>
+              <div>
+                <div class="team-stat__num" data-i18n="stat3Num">Штатный врач</div>
+                <div class="team-stat__text" data-i18n="stat3Txt">ежедневный осмотр, психолог и логопед в команде</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Parent Reviews
+         ==================================================================== -->
+    <section class="section section--soft">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="revEyebrow">Отзывы родителей</span>
+          <h2 class="section-title" data-i18n="revTitle">Что говорят семьи Алматы</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p class="review-text" data-i18n="rev1Text">
+                «Дочка пошла в “Бөбек” в 2 года и адаптировалась за 4 дня без слёз! Очень спасают камеры — в первые дни смотрела с работы и сразу успокаивалась. Отдельное спасибо поварам за безмолочное меню.»
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar">АМ</div>
+              <div>
+                <div class="review-name" data-i18n="rev1Name">Асель Муратова</div>
+                <div class="review-meta" data-i18n="rev1Meta">Мама Амины (2,5 года) · группа «Бөбек»</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p class="review-text" data-i18n="rev2Text">
+                «Сын за год в старшей группе заговорил короткими фразами на английском, выучил казахские стихи и полюбил шахматы. В 6 лет спокойно прошёл тестирование в сильную гимназию без репетиторов.»
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar review-avatar--sage">ТК</div>
+              <div>
+                <div class="review-name" data-i18n="rev2Name">Тимур Касымов</div>
+                <div class="review-meta" data-i18n="rev2Meta">Папа Алихана (5,5 лет) · группа «Болашақ»</div>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="review-stars" aria-label="5 из 5">★★★★★</div>
+              <p class="review-text" data-i18n="rev3Text">
+                «Искали сад с нормальным двором, а не прогулками у парковки. Здесь закрытая зелёная территория и воздух с гор. И огромный плюс — оформили госзаказ, получилось очень выгодно.»
+              </p>
+            </div>
+            <div class="review-author">
+              <div class="review-avatar">ДЖ</div>
+              <div>
+                <div class="review-name" data-i18n="rev3Name">Динара Жумабаева</div>
+                <div class="review-meta" data-i18n="rev3Meta">Мама Санжара (4 года) · группа «Жұлдыз»</div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         FAQ Accordion
+         ==================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow" data-i18n="faqEyebrow">Частые вопросы</span>
+          <h2 class="section-title" data-i18n="faqTitle">Ответы на главное перед экскурсией</h2>
+        </div>
+
+        <div class="faq-list" id="faqList"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Contacts & Inline Excursion Booking Form
+         ==================================================================== -->
+    <section class="section section--soft" id="contacts">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <div>
+            <span class="eyebrow" style="color: rgba(255,255,255,0.75);" data-i18n="contactEyebrow">Приходите познакомиться</span>
+            <h2 class="section-title" data-i18n="contactTitle">Запишитесь на бесплатную экскурсию по саду</h2>
+            <p class="contact-info__subtitle" data-i18n="contactSub">
+              Покажем группы, познакомим с воспитателем, ответим на вопросы по госзаказу и дадим попробовать нашу кухню.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <div>
+              <div class="contact-detail__label" data-i18n="lblAddress">Адрес</div>
+              <div class="contact-detail__val" data-i18n="valAddress">г. Алматы, Бостандыкский р-н, ул. Розыбакиева, 247</div>
+            </div>
+            <div>
+              <div class="contact-detail__label" data-i18n="lblHours">Режим работы</div>
+              <div class="contact-detail__val" data-i18n="valHours">Понедельник – Пятница, 08:00 – 19:00</div>
+            </div>
+            <div>
+              <div class="contact-detail__label" data-i18n="lblPhone">Телефон и WhatsApp</div>
+              <div class="contact-detail__val">+7 (707) 420-18-90</div>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://wa.me/77074201890" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp" data-i18n="btnWaDirect">
+              Написать в WhatsApp
+            </a>
+            <a href="https://2gis.kz/almaty" target="_blank" rel="noopener noreferrer" class="btn btn--ghost-light" data-i18n="btn2gis">
+              Открыть в 2ГИС
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3 class="card-heading" data-i18n="formTitle">Оставить заявку на визит</h3>
+          <p class="card-subheading" data-i18n="formSub">Администратор свяжется с вами в течение 15 минут в рабочее время.</p>
+
+          <form class="form-grid" id="inlineBookingForm">
+            <div class="form-field">
+              <label for="inlineName" data-i18n="fldName">Ваше имя</label>
+              <input id="inlineName" type="text" class="form-input" required data-i18n-placeholder="fldNamePh" placeholder="Например, Айгерим" />
+            </div>
+
+            <div class="form-field">
+              <label for="inlinePhone" data-i18n="fldPhone">Телефон (WhatsApp)</label>
+              <input id="inlinePhone" type="tel" class="form-input" required placeholder="+7 (707) 000-00-00" />
+            </div>
+
+            <div class="form-field">
+              <label for="inlineAge" data-i18n="fldAge">Возраст ребёнка</label>
+              <select id="inlineAge" class="form-input">
+                <option value="1.5-3" data-i18n="fldAge1">1,5 – 3 года (Ясли «Бөбек»)</option>
+                <option value="3-4" data-i18n="fldAge2">3 – 4 года (Младшая «Балдырған»)</option>
+                <option value="4-5" data-i18n="fldAge3">4 – 5 лет (Средняя «Жұлдыз»)</option>
+                <option value="5-6" data-i18n="fldAge4">5 – 6 лет (Подготовка к школе «Болашақ»)</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="inlineNote" data-i18n="fldNote">Комментарий или вопрос (необязательно)</label>
+              <input id="inlineNote" type="text" class="form-input" data-i18n-placeholder="fldNotePh" placeholder="Например: интересует госзаказ и адаптация с сентября" />
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full" data-i18n="fldSubmit">Записаться на экскурсию</button>
+            <p class="form-note" data-i18n="formLegal">Нажимая кнопку, вы соглашаетесь на обработку контактных данных для связи по экскурсии.</p>
+          </form>
+
+          <div class="form-success" id="inlineFormSuccess" role="status">
+            <div class="form-success__title" data-i18n="successTitle">Заявка принята!</div>
+            <p data-i18n="successText">Спасибо! Мы получили ваш запрос и напишем вам в WhatsApp в ближайшее время, чтобы согласовать удобное время экскурсии.</p>
+            <button type="button" class="btn btn--sage btn--sm" id="inlineFormReset" style="margin-top:16px;" data-i18n="successReset">
+              Отправить ещё одну заявку
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Footer
+       ====================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="#top" class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4.5" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.9 19.1l1.6-1.6M17.5 6.5l1.6-1.6" />
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__name">Күншуақ</span>
+            <span class="brand__meta" data-i18n="brandMeta">Балабақша · Алматы</span>
+          </span>
+        </a>
+
+        <div class="footer__nav">
+          <a href="#programs" class="footer__link" data-i18n="navPrograms">Программы</a>
+          <a href="#routine" class="footer__link" data-i18n="navMenu">Режим и меню</a>
+          <a href="#pricing" class="footer__link" data-i18n="navPricing">Стоимость</a>
+          <a href="#about" class="footer__link" data-i18n="navAbout">О садике</a>
+          <a href="#contacts" class="footer__link" data-i18n="navContacts">Контакты</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 «Күншуақ» · Алматы</span>
+        <span data-i18n="footerNote">Демо-версия сайта детского сада «Күншуақ» (Казахстан). Все тексты, фото и тарифы легко настраиваются под ваш садик.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp CTA -->
+  <a href="https://wa.me/77074201890" target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="Написать в WhatsApp">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0C5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.4-1.7a11.9 11.9 0 0 0 5.7 1.4h.1c6.5 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.1-3.6-8.3zm-8.4 18.2h-.1a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.8 1 1-3.7-.2-.4a9.8 9.8 0 0 1-1.5-5.2c0-5.4 4.4-9.8 9.9-9.8 2.6 0 5.1 1 7 2.9a9.8 9.8 0 0 1 2.9 7c0 5.4-4.4 9.8-9.8 9.8zm5.4-7.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.4z" />
+    </svg>
+    <span data-i18n="waFloat">Написать в WhatsApp</span>
+  </a>
+
+  <!-- ======================================================================
+       Booking Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <h3 class="modal-title" id="modalTitle" data-i18n="modalTitle">Запись на экскурсию</h3>
+      <p class="modal-subtitle" data-i18n="modalSub">Приходите всей семьёй — проведём прогулку по группам и ответим на все вопросы.</p>
+      <div class="modal-context-badge" id="modalContextBadge"></div>
+
+      <form class="form-grid" id="modalForm">
+        <div class="form-field">
+          <label for="modalName" data-i18n="fldName">Ваше имя</label>
+          <input id="modalName" type="text" class="form-input" required data-i18n-placeholder="fldNamePh" placeholder="Например, Айгерим" />
+        </div>
+        <div class="form-field">
+          <label for="modalPhone" data-i18n="fldPhone">Телефон (WhatsApp)</label>
+          <input id="modalPhone" type="tel" class="form-input" required placeholder="+7 (707) 000-00-00" />
+        </div>
+        <div class="form-field">
+          <label for="modalAge" data-i18n="fldAge">Возраст ребёнка</label>
+          <select id="modalAge" class="form-input">
+            <option value="1.5-3" data-i18n="fldAge1">1,5 – 3 года (Ясли «Бөбек»)</option>
+            <option value="3-4" data-i18n="fldAge2">3 – 4 года (Младшая «Балдырған»)</option>
+            <option value="4-5" data-i18n="fldAge3">4 – 5 лет (Средняя «Жұлдыз»)</option>
+            <option value="5-6" data-i18n="fldAge4">5 – 6 лет (Подготовка к школе «Болашақ»)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full" data-i18n="fldSubmit">Записаться на экскурсию</button>
+      </form>
+
+      <div class="form-success" id="modalSuccess" role="status">
+        <div class="form-success__title" data-i18n="successTitle">Заявка принята!</div>
+        <p data-i18n="successText">Спасибо! Мы получили ваш запрос и напишем вам в WhatsApp в ближайшее время, чтобы согласовать удобное время экскурсии.</p>
+        <button type="button" class="btn btn--sage btn--sm" id="modalFormReset" style="margin-top:16px;" data-i18n="successReset">
+          Отправить ещё одну заявку
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Gallery Lightbox Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close" data-close-modal aria-label="Закрыть">✕</button>
+      <img id="lightboxImg" src="" alt="" class="lightbox-img" />
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxCaption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
